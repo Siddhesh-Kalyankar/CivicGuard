@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "650262012767",
+    "project_id": "crimewatchai",
+    "storage_bucket": "crimewatchai.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:650262012767:android:83ce48f437485d50c84cea",
+        "android_client_info": {
+          "package_name": "com.example.crimewatch_ai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBPLIrt3YtEWgimYzl2ZY1b3vNTPiqBIeQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
